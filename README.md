@@ -43,18 +43,5 @@
 ### 前提条件
 
 - **操作系统**：Windows 7+ / macOS / Linux（支持 tkinter 的 Python 环境）
-- **Python 版本**：Python 3.8 或更高版本
+- **Python 版本（对于py文件）**：Python 3.8 或更高版本
 
-### 安装与运行
-
-#### 方式一：直接运行源码（推荐开发者）
-
-```bash
-# 克隆仓库
-git clone https://github.com/sunkaiwei-powershell/github-download-accelerator.git
-cd github-download-accelerator
-
-
-
-# 运行程序
-python github_downloader.py
